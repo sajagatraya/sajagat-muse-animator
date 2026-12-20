@@ -1,0 +1,10 @@
+{
+  "title": "Teh Pucuk — Cahaya Sore",
+  "slots": 5,
+  "bpm": 96,
+  "audioStyle": "soft",
+  "scenes": [
+    {"visual":"style","style":"gilded","photo":"teh-pucuk.png","accent":"#d78c54","transition":"cut","tag":"TEH PUCUK HARUM","title":["Jeda","di sore hari"],"caption":"Potret produk dalam cahaya keemasan.","voice":"Saat hari mulai reda, luangkan waktu untuk jeda."},
+    {"visual":"style","style":"porcelain","photo":"teh-pucuk.png","accent":"#bc91aa","transition":"veil","composition":"reverse","tag":"SOROT PRODUK","title":["Satu botol","di tengah frame"],"caption":"Foto asli dan detail kemasan tetap terlihat.","voice":"Cahaya lembut menyoroti warna pada kemasan."}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Koleksi Cahaya",
+  "slots": 5,
+  "bpm": 96,
+  "audioStyle": "soft",
+  "scenes": [
+    {"visual":"style","style":"gilded","accent":"#ca8d54","transition":"cut","tag":"KOLEKSI CAHAYA","title":["Cahaya","dalam lipatan"],"caption":"Garis keemasan bertemu bayangan lembut.","voice":"Cahaya berubah saat menyentuh setiap lipatan."},
+    {"visual":"style","style":"porcelain","accent":"#bc91aa","transition":"veil","composition":"reverse","tag":"STUDI MATERIAL","title":["Mutiara","dan orbit"],"caption":"Lingkaran halus mengitari satu pusat.","voice":"Gerak perlahan memberi ruang untuk melihat detail."},
+    {"visual":"style","style":"prism","accent":"#677fea","transition":"veil","tag":"SPEKTRUM","title":["Bias","di dalam kaca"],"caption":"Lapisan transparan membingkai cahaya.","voice":"Bidang-bidang bertemu, membiaskan warna yang sama."}
+  ]
+}

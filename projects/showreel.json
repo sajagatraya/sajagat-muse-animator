@@ -1,0 +1,13 @@
+{
+  "title": "Sajagat Motion Reel",
+  "slots": 10,
+  "bpm": 96,
+  "scenes": [
+    {"visual":"cartoon","tag":"CARTOON","title":["Langkah kecil","jadi lompatan"],"caption":"Akting karakter lewat pose dan siluet.","accent":"#FFBE7A","voice":"Berawal dari langkah pelan. Lalu satu lompatan kecil mengubah arah ceritanya."},
+    {"visual":"affiliate","tag":"AFFILIATE","title":["Kenali fitur","dalam aksi"],"caption":"Tunjukkan satu manfaat yang bisa dilihat.","accent":"#A8E9C7","voice":"Jelaskan satu manfaat dengan memperlihatkan cara kerjanya. Penonton bisa menilai sendiri."},
+    {"visual":"ad","tag":"IKLAN","title":["Fokus produk","satu pesan"],"caption":"Bentuk, cahaya, dan satu aksi yang mudah diingat.","accent":"#F7B6DA","voice":"Pilih satu pesan untuk iklan ini. Gunakan siluet, warna dan gerak untuk memperjelasnya."},
+    {"visual":"music","tag":"VIDEO CLIP","title":["Ikuti ritme","lewat bentuk"],"caption":"Gerak mengikuti tempo musik.","accent":"#FFC96E","voice":"Bentuk mengikuti ketukan, sementara perubahan warna memberi aksen pada setiap bagian."},
+    {"visual":"education","tag":"EDUKASI","title":["Lihat proses","tiga tahap"],"caption":"Hubungkan setiap tahap dengan gerak yang terbaca.","accent":"#BCE682","voice":"Tunjukkan hubungan antar tahap. Gunakan gerak untuk membantu penonton mengikuti urutannya."},
+    {"visual":"story","tag":"CERITA","title":["Temukan jalan","ke seberang"],"caption":"Perjalanan, jeda, lalu lompatan.","accent":"#BBD3FF","voice":"Tujuan ada di seberang. Karakternya ragu sebentar, lalu mengambil ancang-ancang dan melompat."}
+  ]
+}

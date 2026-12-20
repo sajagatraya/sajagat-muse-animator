@@ -1,0 +1,8 @@
+{
+  "title":"Teh Pucuk Harum", "slots":5, "bpm":108,
+  "scenes":[
+    {"visual":"photo","photo":"teh-pucuk.png","photoStyle":"product","photoShot":"hero","tag":"TEH PUCUK HARUM","title":["Saatnya","istirahat."],"caption":"Buka botol. Ambil jeda.","accent":"#ffe052","voice":"Saatnya istirahat. Buka botol dan ambil jeda."},
+    {"visual":"photo","photo":"teh-pucuk.png","photoStyle":"product","photoShot":"detail","tag":"TEH PUCUK HARUM","title":["Sruput.","Santai."],"caption":"Momen kecil untuk diri sendiri.","accent":"#ffe052","voice":"Sruput. Santai. Nikmati momen kecil untuk diri sendiri."},
+    {"visual":"photo","photo":"teh-pucuk.png","photoStyle":"product","photoShot":"signature","tag":"TEH PUCUK HARUM","title":["Jeda","sejenak."],"caption":"Teh Pucuk Harum.","accent":"#ffe052","voice":"Jeda sejenak. Teh Pucuk Harum."}
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "language": "id",
+  "scenes": [
+    {
+      "accent": "#7EC8FF",
+      "caption": "Padahal cahaya matahari terlihat putih.",
+      "tag": "FENOMENA ALAM",
+      "title": [
+        "Kenapa langit",
+        "siang itu biru?"
+      ],
+      "visual": "sun",
+      "voice": "Siang hari langit tampak biru, tetapi cahaya matahari sebenarnya putih. Rahasianya ada pada udara yang mengelilingi bumi kita.",
+      "voiceEn": "In daytime the sky looks blue, yet sunlight is actually white. The secret lies in the air surrounding our Earth."
+    },
+    {
+      "accent": "#FFD166",
+      "caption": "Putih berisi semua warna pelangi.",
+      "tag": "CAHAYA PUTIH",
+      "title": [
+        "Cahaya putih",
+        "itu campuran"
+      ],
+      "visual": "spectrum",
+      "voice": "Cahaya putih adalah campuran semua warna pelangi, dari merah, kuning, hijau, biru, sampai ungu. Setiap warna punya panjang gelombang berbeda.",
+      "voiceEn": "White light is a mixture of every rainbow color, and each color travels with a different wavelength."
+    },
+    {
+      "accent": "#6EE7D8",
+      "caption": "Molekul udara menghamburkan biru.",
+      "tag": "HAMBURAN RAYLEIGH",
+      "title": [
+        "Biru paling",
+        "mudah tersebar"
+      ],
+      "visual": "scatter",
+      "voice": "Saat cahaya menabrak molekul udara yang sangat kecil, warna biru yang gelombangnya pendek jauh lebih mudah dihamburkan ke segala arah.",
+      "voiceEn": "When light strikes tiny air molecules, short-waved blue light is scattered far more strongly in every direction."
+    },
+    {
+      "accent": "#8ED6D0",
+      "caption": "Biru tersebar memenuhi langit siang.",
+      "tag": "LANGIT SIANG",
+      "title": [
+        "Mata kita",
+        "menangkap biru"
+      ],
+      "visual": "day",
+      "voice": "Karena biru tersebar di seluruh langit, dari arah mana pun kita memandang, cahaya biru itulah yang paling banyak masuk ke mata.",
+      "voiceEn": "Because blue is scattered across the whole sky, whichever way we look, blue light is what reaches our eyes most."
+    },
+    {
+      "accent": "#FF9B78",
+      "caption": "Perjalanan cahaya jauh lebih panjang.",
+      "tag": "MENJELANG SENJA",
+      "title": [
+        "Sore hari",
+        "cerita berubah"
+      ],
+      "visual": "sunset",
+      "voice": "Menjelang senja, cahaya menempuh jalan lebih panjang di udara. Warna biru habis tersebar di jalan, tersisa merah dan jingga.",
+      "voiceEn": "Near sunset, light travels a much longer path through air. The blue is scattered away, leaving red and orange."
+    },
+    {
+      "accent": "#D6C5FF",
+      "caption": "Sunset di Mars justru berwarna biru.",
+      "tag": "BONUS DARI MARS",
+      "title": [
+        "Di Mars",
+        "kebalikannya"
+      ],
+      "visual": "mars",
+      "voice": "Di Mars langit siang tampak kemerahan karena debu, sedangkan cahaya di sekitar matahari terbenam justru terlihat biru.",
+      "voiceEn": "On Mars the daytime sky looks reddish with dust, yet the glow around the setting sun appears blue. Nature always surprises."
+    }
+  ],
+  "slots": 11,
+  "title": "Kenapa Langit Biru?"
+}

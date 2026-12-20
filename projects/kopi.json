@@ -1,0 +1,37 @@
+{
+  "title": "Dari Tetes Jadi Espresso",
+  "language": "id",
+  "slots": 11,
+  "scenes": [
+    {
+      "visual": "cup", "tag": "RASA DAN GERAK", "title": ["Dari tetes", "jadi espresso"], "caption": "Ada perjalanan singkat di balik satu cangkir.", "accent": "#F5B96A",
+      "voice": "Pernah lihat espresso menetes pelan? Di balik cangkir kecil itu, air menempuh perjalanan yang singkat, tetapi tiap tahap mengubah rasanya.",
+      "voiceEn": "Ever watch espresso trickle into a cup? Behind that slow pour is a short journey, and every step changes how the coffee tastes."
+    },
+    {
+      "visual": "tank", "tag": "TANGKI", "title": ["Semua mulai", "dari air"], "caption": "Isi tangki, lalu pompa menarik air.", "accent": "#8ED6D0",
+      "voice": "Air bersih masuk dari tangki. Saat mesin menyeduh, pompa menarik air dan mendorongnya ke bagian pemanas. Ikuti garis biru ini.",
+      "voiceEn": "Fresh water starts in the tank. During brewing, the pump draws it in and pushes it to the heating element. Follow that blue line."
+    },
+    {
+      "visual": "heat", "tag": "PEMANAS", "title": ["Panas mengubah", "ekstraksi"], "caption": "Suhu ikut menentukan apa yang larut.", "accent": "#FF9B78",
+      "voice": "Di bagian pemanas, suhu air naik sebelum mencapai kopi. Suhu ini ikut menentukan seberapa mudah senyawa rasa larut ke dalam air.",
+      "voiceEn": "At the heating element, the water warms up before it reaches the coffee. Its temperature helps determine how readily flavorful compounds dissolve."
+    },
+    {
+      "visual": "basket", "tag": "PORTAFILTER", "title": ["Lewat lapisan", "kopi halus"], "caption": "Ukuran giling memengaruhi aliran.", "accent": "#D6C5FF",
+      "voice": "Air panas didorong melewati lapisan kopi giling. Ukuran gilingan memengaruhi kecepatan aliran, dan itu bisa mengubah rasa di cangkir.",
+      "voiceEn": "Hot water is pushed through a layer of ground coffee. The grind size changes how fast it flows, which can change the taste in the cup."
+    },
+    {
+      "visual": "drop", "tag": "EKSTRAKSI", "title": ["Lihat tetes", "pertamanya"], "caption": "Aliran membawa senyawa dari kopi.", "accent": "#F5B96A",
+      "voice": "Cairan yang keluar membawa senyawa dari kopi. Perhatikan kapan warna aliran mulai berubah dan bagaimana tetes pertama berkembang menjadi aliran.",
+      "voiceEn": "The liquid carries dissolved compounds from the coffee. Watch the color change, and notice how the first drops become a steady stream."
+    },
+    {
+      "visual": "cup", "tag": "CATATAN SEDUH", "title": ["Ubah satu hal", "setiap seduh"], "caption": "Coba gilingan, amati aliran, lalu cicipi.", "accent": "#8ED6D0",
+      "voice": "Mau mencoba sendiri? Ubah satu hal setiap seduh. Coba gilingan berbeda, amati alirannya, lalu cicipi hasilnya.",
+      "voiceEn": "To experiment, change one thing at a time. Try a different grind, watch the flow, and taste the result."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Teh Pucuk • Eksperimen gaya",
+  "slots": 5,
+  "bpm": 120,
+  "audioStyle": "pulse",
+  "scenes": [
+    {
+      "visual": "style",
+      "style": "collage",
+      "photo": "teh-pucuk.png",
+      "tag": "STUDIO PRODUK",
+      "title": [
+        "Rasa",
+        "dalam bentuk"
+      ],
+      "caption": "Label asli tampil dalam komposisi kertas.",
+      "accent": "#ff9e52",
+      "transition": "cut",
+      "voice": "Rasa dalam bentuk."
+    },
+    {
+      "visual": "style",
+      "style": "aurora",
+      "photo": "teh-pucuk.png",
+      "tag": "DETAIL PRODUK",
+      "title": [
+        "Gerak",
+        "dan cahaya"
+      ],
+      "caption": "Foto bergerak di depan lapisan warna.",
+      "accent": "#ff9e52",
+      "transition": "wipe",
+      "voice": "Gerak dan cahaya."
+    },
+    {
+      "visual": "style",
+      "style": "vector",
+      "photo": "teh-pucuk.png",
+      "tag": "PENUTUP",
+      "title": [
+        "Sruput",
+        "dan santai."
+      ],
+      "caption": "Aksen grafis bergerak mengikuti ketukan.",
+      "accent": "#ff9e52",
+      "transition": "slides",
+      "voice": "Sruput dan santai.."
+    }
+  ]
+}

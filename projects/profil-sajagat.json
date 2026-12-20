@@ -1,0 +1,8 @@
+{
+  "title":"SAJAGAT", "slots":5, "bpm":98,
+  "scenes":[
+    {"visual":"photo","photo":"sajagat.png","photoStyle":"portrait","photoShot":"hero","tag":"PROFIL SAJAGAT","title":["Siap.","Fokus."],"caption":"Satu langkah setiap hari.","accent":"#77dbff","voice":"Siap. Fokus. Ambil satu langkah setiap hari."},
+    {"visual":"photo","photo":"sajagat.png","photoStyle":"portrait","photoShot":"detail","tag":"PROFIL SAJAGAT","title":["Fokus","pada gerak."],"caption":"Mulai dengan gerak yang tepat.","accent":"#77dbff","voice":"Perhatikan gerak. Bangun kebiasaan sedikit demi sedikit."},
+    {"visual":"photo","photo":"sajagat.png","photoStyle":"portrait","photoShot":"signature","tag":"PROFIL SAJAGAT","title":["Tetap","berlatih."],"caption":"SAJAGAT.","accent":"#77dbff","voice":"Tetap berlatih. Sajagat."}
+  ]
+}

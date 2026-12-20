@@ -1,0 +1,178 @@
+{
+  "title": "Koleksi Cahaya — Latihan 60 Detik",
+  "slots": 5,
+  "bpm": 96,
+  "audioStyle": "soft",
+  "scenes": [
+    {
+      "visual": "style",
+      "style": "gilded",
+      "accent": "#ca8d54",
+      "transition": "cut",
+      "tag": "CAHAYA PERTAMA",
+      "title": [
+        "Lihat",
+        "arah cahaya"
+      ],
+      "caption": "Mulai dengan satu titik terang.",
+      "voice": "Lihat arah cahaya dan satu titik yang menjadi pusat.",
+      "composition": "standard"
+    },
+    {
+      "visual": "style",
+      "style": "porcelain",
+      "accent": "#bc91aa",
+      "transition": "veil",
+      "composition": "reverse",
+      "tag": "BENTUK UTAMA",
+      "title": [
+        "Lingkaran",
+        "yang tenang"
+      ],
+      "caption": "Sisakan ruang di sekitar bentuk.",
+      "voice": "Di ruang yang lapang, gerak sekecil apa pun akan terlihat."
+    },
+    {
+      "visual": "style",
+      "style": "prism",
+      "accent": "#677fea",
+      "transition": "veil",
+      "tag": "PANTULAN",
+      "title": [
+        "Sudut",
+        "dan pantulan"
+      ],
+      "caption": "Sudut yang berubah memberi warna baru.",
+      "voice": "Ketika sudut berubah, warna dan pantulannya ikut berubah.",
+      "composition": "standard"
+    },
+    {
+      "visual": "style",
+      "style": "gilded",
+      "accent": "#ca8d54",
+      "transition": "veil",
+      "tag": "JARAK",
+      "title": [
+        "Dekat",
+        "dan jauh"
+      ],
+      "caption": "Latar lembut memberi jarak pada subjek.",
+      "voice": "Beri jarak antara latar, objek, dan tulisan.",
+      "composition": "standard"
+    },
+    {
+      "visual": "style",
+      "style": "porcelain",
+      "accent": "#bc91aa",
+      "transition": "veil",
+      "composition": "reverse",
+      "tag": "IRAMA",
+      "title": [
+        "Tahan",
+        "satu ketukan"
+      ],
+      "caption": "Satu jeda membantu mata mengikuti gerak.",
+      "voice": "Tahan satu ketukan sebelum memindahkan perhatian."
+    },
+    {
+      "visual": "style",
+      "style": "prism",
+      "accent": "#677fea",
+      "transition": "veil",
+      "tag": "KONTRAS",
+      "title": [
+        "Pilih",
+        "pusat perhatian"
+      ],
+      "caption": "Cahaya paling kuat berada dekat fokus.",
+      "voice": "Cahaya yang paling kuat membimbing mata.",
+      "composition": "standard"
+    },
+    {
+      "visual": "style",
+      "style": "gilded",
+      "photo": "teh-pucuk.png",
+      "accent": "#d78c54",
+      "transition": "veil",
+      "tag": "CONTOH PRODUK",
+      "title": [
+        "Kenali",
+        "siluetnya"
+      ],
+      "caption": "Foto asli menjadi pusat perhatian.",
+      "voice": "Ketika objeknya nyata, siluet dan label membantu kita mengenalinya.",
+      "composition": "standard"
+    },
+    {
+      "visual": "style",
+      "style": "porcelain",
+      "photo": "teh-pucuk.png",
+      "accent": "#bc91aa",
+      "transition": "veil",
+      "composition": "reverse",
+      "tag": "DETAIL",
+      "title": [
+        "Beri ruang",
+        "pada kemasan"
+      ],
+      "caption": "Tepi matte dan label perlu terbaca.",
+      "voice": "Beri ruang agar detail kemasan tetap terbaca."
+    },
+    {
+      "visual": "style",
+      "style": "gilded",
+      "accent": "#ca8d54",
+      "transition": "veil",
+      "tag": "AKSEN",
+      "title": [
+        "Sorot",
+        "satu detail"
+      ],
+      "caption": "Aksen bergerak seperlunya.",
+      "voice": "Gerakkan aksen hanya ketika ia membantu menjelaskan sesuatu.",
+      "composition": "standard"
+    },
+    {
+      "visual": "style",
+      "style": "porcelain",
+      "accent": "#bc91aa",
+      "transition": "veil",
+      "composition": "standard",
+      "tag": "KOMPOSISI",
+      "title": [
+        "Jaga",
+        "ruang baca"
+      ],
+      "caption": "Sisakan area tenang di sekitar teks.",
+      "voice": "Judul lebih mudah terbaca saat sekelilingnya tenang."
+    },
+    {
+      "visual": "style",
+      "style": "prism",
+      "accent": "#677fea",
+      "transition": "veil",
+      "tag": "PENUTUP",
+      "title": [
+        "Turunkan",
+        "intensitas"
+      ],
+      "caption": "Perlambat gerak menuju akhir.",
+      "voice": "Setelah pesan sampai, beri penonton waktu melihat hasilnya.",
+      "composition": "reverse"
+    },
+    {
+      "visual": "style",
+      "style": "gilded",
+      "accent": "#ca8d54",
+      "transition": "veil",
+      "tag": "KOLEKSI CAHAYA",
+      "title": [
+        "Akhiri",
+        "dengan tenang"
+      ],
+      "caption": "Cahaya, gerak, dan ruang bekerja bersama.",
+      "voice": "Cahaya, gerak, dan ruang membawa kita sampai ke akhir.",
+      "composition": "standard"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "title": "SAJAGAT Motion Styles",
+  "slots": 5,
+  "bpm": 120,
+  "audioStyle": "punch",
+  "scenes": [
+    {
+      "visual": "style",
+      "style": "vector",
+      "tag": "BENTUK DASAR",
+      "title": [
+        "Satu bentuk",
+        "banyak ritme"
+      ],
+      "caption": "Bentuk sederhana tumbuh mengikuti beat.",
+      "accent": "#fe6a4c",
+      "transition": "cut",
+      "voice": "Satu bentuk banyak ritme. Bentuk sederhana tumbuh mengikuti beat."
+    },
+    {
+      "visual": "style",
+      "style": "line",
+      "tag": "GARIS HIDUP",
+      "title": [
+        "Garis",
+        "punya arah"
+      ],
+      "caption": "Goresan membuka bentuk sedikit demi sedikit.",
+      "accent": "#db6734",
+      "transition": "wipe",
+      "voice": "Garis punya arah. Goresan membuka bentuk sedikit demi sedikit."
+    },
+    {
+      "visual": "style",
+      "style": "isometric",
+      "tag": "RUANG KOTA",
+      "title": [
+        "Bangun",
+        "ruang baru"
+      ],
+      "caption": "Balok naik dalam perspektif isometrik.",
+      "accent": "#4a98e8",
+      "transition": "slides",
+      "voice": "Bangun ruang baru. Balok naik dalam perspektif isometrik."
+    },
+    {
+      "visual": "style",
+      "style": "material",
+      "tag": "BENTUK LEMBUT",
+      "title": [
+        "Cahaya",
+        "dan volume"
+      ],
+      "caption": "Bayangan dan warna memberi kesan volume.",
+      "accent": "#e76b82",
+      "transition": "iris",
+      "voice": "Cahaya dan volume. Bayangan dan warna memberi kesan volume."
+    },
+    {
+      "visual": "style",
+      "style": "cel",
+      "tag": "GARIS BERGETAR",
+      "title": [
+        "Coretan",
+        "jadi karakter"
+      ],
+      "caption": "Kontur bergerak dengan gaya gambar tangan.",
+      "accent": "#ed6759",
+      "transition": "cut",
+      "voice": "Coretan jadi karakter. Kontur bergerak dengan gaya gambar tangan."
+    },
+    {
+      "visual": "style",
+      "style": "collage",
+      "tag": "POTONG DAN TEMPEL",
+      "title": [
+        "Tempel",
+        "lalu gerakkan"
+      ],
+      "caption": "Lapisan kertas bergeser dan saling menyilang.",
+      "accent": "#ec416b",
+      "transition": "wipe",
+      "voice": "Tempel lalu gerakkan. Lapisan kertas bergeser dan saling menyilang."
+    },
+    {
+      "visual": "style",
+      "style": "liquid",
+      "tag": "GERAK CAIR",
+      "title": [
+        "Alirkan",
+        "warna"
+      ],
+      "caption": "Gelombang mengikuti irama suara.",
+      "accent": "#9f70ff",
+      "transition": "slides",
+      "voice": "Alirkan warna. Gelombang mengikuti irama suara."
+    },
+    {
+      "visual": "style",
+      "style": "morph",
+      "tag": "METAMORFOSIS",
+      "title": [
+        "Bentuk",
+        "berubah"
+      ],
+      "caption": "Siluet berubah melalui interpolasi titik.",
+      "accent": "#835aff",
+      "transition": "iris",
+      "voice": "Bentuk berubah. Siluet berubah melalui interpolasi titik."
+    },
+    {
+      "visual": "style",
+      "style": "bauhaus",
+      "tag": "GEOMETRI",
+      "title": [
+        "Sudut",
+        "dan ritme"
+      ],
+      "caption": "Lingkaran, segitiga, dan blok menjadi komposisi.",
+      "accent": "#e74736",
+      "transition": "cut",
+      "voice": "Sudut dan ritme. Lingkaran, segitiga, dan blok menjadi komposisi."
+    },
+    {
+      "visual": "style",
+      "style": "synthwave",
+      "tag": "SINTESIS NEON",
+      "title": [
+        "Laju",
+        "malam"
+      ],
+      "caption": "Grid perspektif bergerak menuju kamera.",
+      "accent": "#f876ce",
+      "transition": "wipe",
+      "voice": "Laju malam. Grid perspektif bergerak menuju kamera."
+    },
+    {
+      "visual": "style",
+      "style": "aurora",
+      "tag": "KACA CAHAYA",
+      "title": [
+        "Lapisan",
+        "bercahaya"
+      ],
+      "caption": "Kartu transparan melintas di pita warna.",
+      "accent": "#77f0ce",
+      "transition": "slides",
+      "voice": "Lapisan bercahaya. Kartu transparan melintas di pita warna."
+    },
+    {
+      "visual": "style",
+      "style": "captions",
+      "tag": "TEKS POP",
+      "title": [
+        "Aksen",
+        "dan suara"
+      ],
+      "caption": "Panel tipografi pop memberi penekanan.",
+      "accent": "#f49dc8",
+      "transition": "iris",
+      "voice": "Aksen dan suara. Panel tipografi pop memberi penekanan."
+    },
+    {
+      "visual": "style",
+      "style": "sticker",
+      "tag": "STIKER",
+      "title": [
+        "Detail",
+        "jadi ikon"
+      ],
+      "caption": "Ikon bergerak seperti stiker berlapis.",
+      "accent": "#ffbb54",
+      "transition": "cut",
+      "voice": "Detail jadi ikon. Ikon bergerak seperti stiker berlapis."
+    },
+    {
+      "visual": "style",
+      "style": "hud",
+      "tag": "ANTARMUKA",
+      "title": [
+        "Bidik",
+        "gerakan"
+      ],
+      "caption": "Cincin radar dan sapuan berputar.",
+      "accent": "#67f2e4",
+      "transition": "wipe",
+      "voice": "Bidik gerakan. Cincin radar dan sapuan berputar."
+    },
+    {
+      "visual": "style",
+      "style": "pixel",
+      "tag": "PIKSEL",
+      "title": [
+        "Langkah",
+        "berikutnya"
+      ],
+      "caption": "Kotak piksel bergerak dalam pose bertahap.",
+      "accent": "#f99d60",
+      "transition": "slides",
+      "voice": "Langkah berikutnya. Kotak piksel bergerak dalam pose bertahap."
+    }
+  ]
+}

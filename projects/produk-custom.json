@@ -1,0 +1,15 @@
+{
+  "title": "Prototipe Botol",
+  "slots": 8,
+  "scenes": [
+    {
+      "visual":"affiliate", "tag":"DEMO VEKTOR", "title":["Satu bentuk","satu manfaat"], "caption":"Botol dan tetesan digambar sebagai layer terpisah.", "accent":"#78E7B4",
+      "voice":"Mulai dari siluet botol. Lalu gerakkan tetesan terpisah untuk memberi konteks pada produk.",
+      "art": [
+        {"d":"M274 210 H342 V266 Q387 283 387 332 V463 Q387 489 361 489 H255 Q229 489 229 463 V332 Q229 283 274 266 Z","fill":"#78E7B4","stroke":"#202044","strokeWidth":10,"from":[-36,69,1,0],"to":[0,0,1,1],"start":0,"length":1.2},
+        {"d":"M278 185 H338 Q351 185 351 199 V224 H265 V199 Q265 185 278 185 Z","fill":"#FFF4CF","from":[-36,-59,1,0],"to":[0,0,1,1],"start":0.25,"length":0.85},
+        {"d":"M465 237 Q421 298 421 324 A44 44 0 0 0 509 324 Q509 298 465 237 Z","fill":"#FFF4CF","from":[0,-70,1,0],"to":[0,0,1,1],"start":1.25,"length":1.1}
+      ]
+    }
+  ]
+}
